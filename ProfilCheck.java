@@ -1,8 +1,14 @@
+/**
+* Programm kontorlliert Alter und überprüft Status, ob Lehre möglich 
+* ist und ob Erziehungsberechtigte ab dem Alter relevant sind. Gibt Namen
+* Sowie Ziel aus 
+*/
+
 public class ProfilCheck {
     public static void main(String[] args) {
         String name ="Fabijo";
         int alter = 17;
-        String ziel ="Applikationsentwickler";
+        String ziel ="Software Engineer";
 
         System.out.println("Name: " +name);
         System.out.println("Alter: " +alter);
